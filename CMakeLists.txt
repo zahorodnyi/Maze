@@ -4,9 +4,9 @@ project(maze_generator)
 set(CMAKE_CXX_STANDARD 20)
 
 add_executable(maze_generator
-        main.cpp
-        maze.cpp
+        src/main.cpp
+        src/maze.cpp
 )
 add_executable(checker
-        checker.cpp
+        tests/checker.cpp
 )

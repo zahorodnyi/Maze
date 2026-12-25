@@ -1,5 +1,18 @@
-checker
-maze_generator
-maze
-cmake-build-debug
-build
+# Build output
+build/
+cmake-build-*/
+
+# Compiled binaries and objects (in-source builds)
+/maze_generator
+/checker
+/maze
+*.o
+*.out
+*.dSYM/
+
+# IDE / editor
+.idea/
+.vscode/
+
+# OS
+.DS_Store
